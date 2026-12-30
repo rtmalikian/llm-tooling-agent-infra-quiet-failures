@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "When Agent Plumbing Fails Quietly: A Retrospective Analysis of Open-Source Contributions to LLM Tooling and Agent Infrastructure"
+authors:
+  - family-names: Malikian
+    given-names: Raphael T.
+    orcid: "https://orcid.org/0009-0008-4326-4205"
+    affiliation: "Independent Researcher, Palmdale, CA, USA"
+version: "2.0"
+date-released: "2026-12-30"
+doi: "10.5281/zenodo.25815003"
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.25815003"
